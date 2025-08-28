@@ -1,8 +1,8 @@
 [
     {
         "name": "phpmailer/phpmailer",
-        "version": "v6.0.3",
-        "version_normalized": "6.0.3.0",
+    "version": "8.3.25",
+        "version_normalized": "8.3.25",
         "source": {
             "type": "git",
             "url": "https://github.com/PHPMailer/PHPMailer.git",
